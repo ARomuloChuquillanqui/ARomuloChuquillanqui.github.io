@@ -1,0 +1,8 @@
+github_users:
+  - ARomuloChuquillanqui
+
+repo_description_lines_max: 2
+
+# Agrega aquí tus repositorios públicos con el formato usuario/repositorio, por ejemplo:
+# github_repos:
+#   - ARomuloChuquillanqui/Gemelo_IoT

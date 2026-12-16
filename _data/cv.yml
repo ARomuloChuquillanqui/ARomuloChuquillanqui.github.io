@@ -1,0 +1,102 @@
+cv:
+  name: Abel Romulo Chuquillanqui Maraví
+  label: Mechatronics Engineering Student
+  email: your.email@utec.edu.pe # TODO: tu correo
+  location: Lima, Peru
+  image: ""
+  summary: Mechatronics Engineering student at UTEC interested in robotics, intelligent machines and embedded systems.
+
+  social_networks:
+    - network: GitHub
+      username: ARomuloChuquillanqui
+    # - network: LinkedIn
+    #   username: your-linkedin-username # TODO
+
+  sections:
+    Education:
+      - institution: University of Engineering and Technology (UTEC)
+        location: Lima, Peru
+        url: https://www.utec.edu.pe/
+        area: Mechatronics Engineering
+        studyType: B.E.
+        start_date: 2025-03
+        end_date: present
+        score: "15.76/20"
+        courses: "Digital Circuits (VHDL/FPGA), Modeling and Simulation, Numerical Methods, Rigid-Body Dynamics, Electric Circuits I and II"
+        highlights:
+          - One academic term ahead of the standard curriculum.
+          - "Target specializations: Intelligent Machines and Advanced Robotics."
+
+    Experience:
+      - company: Human Assistive Biomechanics Lab, UTEC
+        position: Undergraduate Researcher
+        location: Lima, Peru
+        start_date: 2026-12
+        end_date: present
+        summary: Literature review and problem definition for an assistive ankle exoskeleton, advised by Prof. W. Barrutia.
+
+      - company: Digital Twin of Classroom L418, UTEC
+        position: Student Researcher
+        location: Lima, Peru
+        start_date: 2026-08
+        end_date: present
+        summary: Communication and data architecture for an ESP32 sensor network (ESP-NOW, MQTT, InfluxDB, Grafana, Docker), with Prof. J. Figueroa.
+        highlights:
+          - Architecture adopted as the baseline for the other teams of the course.
+
+      - company: Red River Ski Area
+        position: Lift Operator (J-1 Summer Work and Travel)
+        location: Red River, NM, USA
+        start_date: 2026-12
+        end_date: 2027-03
+        summary: Operated passenger lifts and ensured guest safety in an international team.
+
+    Volunteer:
+      - company: UTEC ROS Club
+        position: Vice President
+        location: Lima, Peru
+        start_date: 2026-01
+        end_date: present
+        summary: Student organization focused on robotics with ROS. # TODO: agrega logros concretos
+
+    Projects:
+      - name: Concurrent Traffic Light Controller in VHDL
+        summary: Moore FSM, debouncer, pedestrian-request memory with anti-abuse logic and multiplexed countdown display on a Basys 3 FPGA, validated in hardware.
+        highlights:
+          - VHDL, Vivado, Artix-7
+
+      - name: RTL Architecture for Mean Signal Power via UART
+        summary: UART reception, Block RAM storage and mean-square power computation on a Basys 3 FPGA, using about 3% of the LUTs.
+        highlights:
+          - VHDL, FSM design, hardware-in-the-loop testing
+
+      - name: Differential Inverse Kinematics of the Franka Emika Panda
+        summary: Research article and poster for the Numerical Methods course.
+        start_date: 2026-11
+        end_date: 2026-11
+
+      - name: Mobile Robot Modeling and Prototyping
+        summary: Omnidirectional and differential-drive robots in Simulink and Simscape compared with a physical prototype.
+
+    Skills:
+      - name: Robotics and Control
+        keywords: "ROS, Ubuntu, MATLAB/Simulink, Simscape, kinematic and dynamic modeling, PID control"
+
+      - name: Embedded Systems and Digital Design
+        keywords: "VHDL, Xilinx Vivado, FPGA (Basys 3), ESP32, Arduino, UART, ESP-NOW, MQTT"
+
+      - name: Programming and Data
+        keywords: "Python, C/C++, MATLAB, React, Docker, InfluxDB, Grafana, Git"
+
+      - name: Design
+        keywords: "Autodesk Inventor"
+
+    Languages:
+      - name: Spanish
+        summary: "Native"
+
+      - name: English
+        summary: "B2 First (Cambridge)" # TODO: actualiza con tu Duolingo English Test
+
+      - name: Mandarin Chinese
+        summary: "Basic (Confucius Institute)"
