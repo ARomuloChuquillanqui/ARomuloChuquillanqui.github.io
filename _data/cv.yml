@@ -1,7 +1,7 @@
 cv:
   name: Abel Romulo Chuquillanqui Maraví
   label: Mechatronics Engineering Student
-  email: your.email@utec.edu.pe # TODO: tu correo
+  email: abel.chuquillanqui@utec.edu.pe
   location: Lima, Peru
   image: ""
   summary: Mechatronics Engineering student at UTEC interested in robotics, intelligent machines and embedded systems.
@@ -9,8 +9,8 @@ cv:
   social_networks:
     - network: GitHub
       username: ARomuloChuquillanqui
-    # - network: LinkedIn
-    #   username: your-linkedin-username # TODO
+    - network: LinkedIn
+      username: abel-romulo-chuquillanqui-marav%C3%AD-5b7685348
 
   sections:
     Education:
