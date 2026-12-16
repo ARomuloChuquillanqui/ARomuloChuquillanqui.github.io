@@ -2,7 +2,6 @@
 
 Hecha con la plantilla [al-folio](https://github.com/alshedivat/al-folio) (licencia MIT).
 
-
 1. En GitHub, crea un repositorio **público** llamado exactamente `ARomuloChuquillanqui.github.io` (sin README ni licencia).
 2. Sube el contenido de esta carpeta:
    ```bash
