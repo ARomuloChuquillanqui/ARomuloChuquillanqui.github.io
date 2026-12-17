@@ -2,7 +2,7 @@
 layout: page
 title: RTL Architecture for Mean Signal Power via UART
 description: Serial data acquisition, Block RAM and DSP datapath on an Artix-7 FPGA (Basys 3)
-img:
+img: assets/img/projects/uart_rtl_schematic.jpg
 importance: 3
 category: coursework
 ---
@@ -16,6 +16,15 @@ P = \frac{1}{256}\sum_{n=0}^{255} x[n]^2
 $$
 
 The division by 256 is a right shift by 8 bits. The result appears on the 7-segment display.
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/projects/uart_rtl_schematic.jpg" title="RTL schematic generated in Vivado: UART receiver, 256-sample RAM, power calculator, report generator, UART transmitter and display controller." class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">
+  RTL schematic generated in Vivado: UART receiver, 256-sample RAM, power calculator, report generator, UART transmitter and display controller.
+</div>
 
 **Modules:** UART receiver and transmitter (FSMs with two-flip-flop synchronizers), power calculator (FSM driving the RAM addresses and a 20-bit accumulator), display controller, and a report generator that sends the character-frequency count back to the PC on demand, sharing the UART line through a multiplexer and a `tx_busy` handshake.
 
