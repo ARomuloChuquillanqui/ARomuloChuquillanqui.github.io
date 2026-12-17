@@ -75,6 +75,9 @@ cv:
         start_date: 2026-11
         end_date: 2026-11
 
+      - name: Balance Control of an Inverted Pendulum on a Cart
+        summary: State-space modeling, stability analysis, PID (adapted Ziegler-Nichols) and LQR control in MATLAB and Simulink.
+
       - name: Mobile Robot Modeling and Prototyping
         summary: Omnidirectional and differential-drive robots in Simulink and Simscape compared with a physical prototype.
 

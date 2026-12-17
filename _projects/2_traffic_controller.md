@@ -12,6 +12,7 @@ category: coursework
 <p>
   <a href="{{ '/assets/pdf/traffic_controller_report.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Report (PDF)</a>
   <a href="https://www.youtube.com/watch?v=kd_1FfWK7Qc" class="btn btn-sm z-depth-0" role="button" target="_blank">Video (YouTube)</a>
+  <a href="https://github.com/ARomuloChuquillanqui/traffic-controller-vhdl" class="btn btn-sm z-depth-0" role="button" target="_blank">Code (GitHub)</a>
 </p>
 
 **Problem.** Traffic controllers built on sequential microcontrollers struggle with concurrent tasks (countdowns, button reading, display refresh). An FPGA runs all of them in parallel.
@@ -51,5 +52,3 @@ category: coursework
 <div class="caption">
   Project video.
 </div>
-
-<!-- TODO: enlace al repositorio del código -->
