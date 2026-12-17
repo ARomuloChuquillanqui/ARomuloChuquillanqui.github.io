@@ -11,6 +11,7 @@ category: coursework
 
 <p>
   <a href="{{ '/assets/pdf/uart_power_report.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Report (PDF)</a>
+  <a href="https://www.youtube.com/watch?v=YNsGW9yrCXs" class="btn btn-sm z-depth-0" role="button" target="_blank">Video (YouTube)</a>
 </p>
 
 **What it does.** The FPGA receives a stream of ASCII characters from a PC over UART, keeps only the valid ones (digits and lowercase letters, mapped to values 0–35), stores 256 samples in Block RAM and computes the **mean-square power** of the signal:
@@ -42,5 +43,14 @@ The division by 256 is a right shift by 8 bits. The result appears on the 7-segm
 </div>
 
 **Validation:** four testbench stress cases in Vivado (full buffer, mixed input, overflow, noise filtering) and hardware-in-the-loop with PuTTY. The design uses only about **3 % of the LUTs** of the FPGA.
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    {% include video.liquid path="https://www.youtube.com/embed/YNsGW9yrCXs" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">
+  Project video.
+</div>
 
 <!-- TODO: agrega el enlace al repositorio del código -->

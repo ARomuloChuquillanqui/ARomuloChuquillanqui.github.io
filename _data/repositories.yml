@@ -3,6 +3,6 @@ github_users:
 
 repo_description_lines_max: 2
 
-# Agrega aquí tus repositorios públicos con el formato usuario/repositorio, por ejemplo:
-# github_repos:
-#   - ARomuloChuquillanqui/Gemelo_IoT
+github_repos:
+  - ARomuloChuquillanqui/franka-differential-ik
+  - ARomuloChuquillanqui/mobile-robot-dynamics

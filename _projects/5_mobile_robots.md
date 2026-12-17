@@ -11,6 +11,7 @@ category: coursework
 
 <p>
   <a href="{{ '/assets/pdf/mobile_robot_report.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Report (PDF)</a>
+  <a href="https://github.com/ARomuloChuquillanqui/mobile-robot-dynamics" class="btn btn-sm z-depth-0" role="button" target="_blank">Code (GitHub)</a>
 </p>
 
 **Goal.** Predict how a two-wheel differential-drive robot moves and check the prediction against a real prototype.

@@ -11,6 +11,7 @@ category: coursework
 
 <p>
   <a href="{{ '/assets/pdf/traffic_controller_report.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Report (PDF)</a>
+  <a href="https://www.youtube.com/watch?v=kd_1FfWK7Qc" class="btn btn-sm z-depth-0" role="button" target="_blank">Video (YouTube)</a>
 </p>
 
 **Problem.** Traffic controllers built on sequential microcontrollers struggle with concurrent tasks (countdowns, button reading, display refresh). An FPGA runs all of them in parallel.
@@ -42,4 +43,13 @@ category: coursework
 
 **Validation:** functional simulation in Vivado and implementation on hardware.
 
-<!-- TODO: agrega una captura de la simulación en Vivado y el enlace al repositorio del código -->
+<div class="row justify-content-sm-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    {% include video.liquid path="https://www.youtube.com/embed/kd_1FfWK7Qc" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">
+  Project video.
+</div>
+
+<!-- TODO: enlace al repositorio del código -->

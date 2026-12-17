@@ -12,6 +12,7 @@ category: research
 <p>
   <a href="{{ '/assets/pdf/franka_article.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Article (PDF)</a>
   <a href="{{ '/assets/pdf/franka_poster.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Poster (PDF)</a>
+  <a href="https://github.com/ARomuloChuquillanqui/franka-differential-ik" class="btn btn-sm z-depth-0" role="button" target="_blank">Code (GitHub)</a>
 </p>
 
 **Question.** For a redundant 7-DoF robot doing a pick-and-place task, what matters more for accuracy: how the Jacobian is inverted, or how the joint velocities are integrated?
